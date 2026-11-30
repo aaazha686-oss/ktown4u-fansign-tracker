@@ -1,24 +1,11 @@
 {
- "updatedAt": "2026-11-29T23:59:13+00:00",
+ "updatedAt": "2026-11-30T00:00:28+00:00",
  "platforms": [
   {
    "id": "ktown4u",
    "name": "Ktown4u",
    "supported": true,
    "events": [
-    {
-     "eventNo": "44635898",
-     "title": "WENDY",
-     "description": "On / Off-line Sign Event",
-     "start": "2026-11-27 12:00:00.0",
-     "end": "2026-11-30 00:00:00.0",
-     "autofound": true,
-     "status": "live",
-     "tracked": true,
-     "hasSummary": false,
-     "total": 9357,
-     "members": 9
-    },
     {
      "eventNo": "44636538",
      "title": "P1Harmony",
@@ -733,6 +720,19 @@
      "hasSummary": true,
      "total": 7842,
      "members": 7
+    },
+    {
+     "eventNo": "44635898",
+     "title": "WENDY",
+     "description": "On / Off-line Sign Event",
+     "start": "2026-11-27 12:00:00.0",
+     "end": "2026-11-30 00:00:00.0",
+     "autofound": true,
+     "status": "ended",
+     "tracked": true,
+     "hasSummary": false,
+     "total": 9357,
+     "members": 9
     }
    ]
   },
