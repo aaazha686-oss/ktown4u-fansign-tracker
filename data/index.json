@@ -1,24 +1,11 @@
 {
- "updatedAt": "2026-11-30T23:59:36+00:00",
+ "updatedAt": "2026-12-01T00:00:49+00:00",
  "platforms": [
   {
    "id": "ktown4u",
    "name": "Ktown4u",
    "supported": true,
    "events": [
-    {
-     "eventNo": "44636538",
-     "title": "P1Harmony",
-     "description": "On / Off-line Video Call",
-     "start": "2026-11-27 15:00:00.0",
-     "end": "2026-12-01 00:00:00.0",
-     "autofound": true,
-     "status": "live",
-     "tracked": true,
-     "hasSummary": false,
-     "total": 9584,
-     "members": 19
-    },
     {
      "eventNo": "44469917",
      "title": "IVE",
@@ -733,6 +720,19 @@
      "hasSummary": true,
      "total": 9357,
      "members": 9
+    },
+    {
+     "eventNo": "44636538",
+     "title": "P1Harmony",
+     "description": "On / Off-line Video Call",
+     "start": "2026-11-27 15:00:00.0",
+     "end": "2026-12-01 00:00:00.0",
+     "autofound": true,
+     "status": "ended",
+     "tracked": true,
+     "hasSummary": false,
+     "total": 9584,
+     "members": 19
     }
    ]
   },
