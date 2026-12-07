@@ -1,6 +1,17 @@
 {
- "updatedAt": "2026-12-07T09:08:21+00:00",
+ "updatedAt": "2026-12-07T09:09:42+00:00",
  "events": [
+  {
+   "eventNo": "g173283",
+   "title": "[SPECIAL PHOTO EVENT] EXO-KASE Waking Up The City (Poster Ver.)",
+   "platform": "ktown4u",
+   "status": "live",
+   "tracked": true,
+   "total": 4,
+   "members": 1,
+   "hasSummary": false,
+   "kind": "showcase"
+  },
   {
    "eventNo": "g172409",
    "title": "[FAN SHOWCASE] EXO-KASE Waking Up The City (Poster Ver.)",
