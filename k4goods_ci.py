@@ -132,10 +132,22 @@ def main():
     if not goods:
         return
     print(f"[k4goods] 启动 goods={len(goods)}")
-    live = [g for g in goods if not g.get("ended")]
+    now = datetime.now(BJ)
+
+    def _done(g):
+        """ended:true,或 end(北京时间 "YYYY-MM-DD HH:MM")已过 -> 停抓保留。截止后多抓 2 分钟收尾。"""
+        if g.get("ended"):
+            return True
+        try:
+            end = datetime.strptime(g.get("end", ""), "%Y-%m-%d %H:%M").replace(tzinfo=BJ)
+        except ValueError:
+            return False
+        return now > end + timedelta(minutes=2)
+
+    live = [g for g in goods if not _done(g)]
     with ThreadPoolExecutor(max_workers=min(8, len(live) or 1)) as ex:
         polled = list(ex.map(poll_one, live))
-    summary = polled + [ended_entry(g) for g in goods if g.get("ended")]
+    summary = polled + [ended_entry(g) for g in goods if _done(g)]
     idx = {"updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "events": summary}
     json.dump(idx, open(os.path.join(DATADIR, "goods_index.json"), "w", encoding="utf-8"),
