@@ -4,7 +4,7 @@
   "commitEvery": 60,
   "discoverEvery": 60,
   "fanmeEvery": 10,
-  "goodsEvery": 20,
+  "goodsEvery": 10,
   "ktown4u": {
     "shopNo": 164,
     "autoTrackOpenFansign": true,
@@ -22,7 +22,8 @@
         "goodsNo": 173283,
         "shopNo": 174,
         "name": "[SPECIAL PHOTO EVENT] EXO-KASE Waking Up The City (Poster Ver.)",
-        "label": "EXO-KASE 特别合影"
+        "label": "EXO-KASE 特别合影",
+        "end": "2026-12-09 16:59"
       }
     ],
     "excludeEvents": [
