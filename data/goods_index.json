@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T09:32:12+00:00",
+ "updatedAt": "2026-12-08T09:33:34+00:00",
  "events": [
   {
    "eventNo": "g173283",
@@ -7,7 +7,7 @@
    "platform": "ktown4u",
    "status": "live",
    "tracked": true,
-   "total": 64,
+   "total": 73,
    "members": 1,
    "hasSummary": false,
    "kind": "showcase"
