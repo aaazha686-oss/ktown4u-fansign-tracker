@@ -1,11 +1,24 @@
 {
- "updatedAt": "2026-12-29T13:00:13+00:00",
+ "updatedAt": "2026-12-29T13:01:41+00:00",
  "platforms": [
   {
    "id": "ktown4u",
    "name": "Ktown4u",
    "supported": true,
    "events": [
+    {
+     "eventNo": "44750768",
+     "title": "SUPER JUNIOR D&E",
+     "description": "Sign Event & Special Photo Event",
+     "start": "2026-12-29 13:00:00.0",
+     "end": "2027-01-01 00:00:00.0",
+     "autofound": true,
+     "status": "live",
+     "tracked": true,
+     "hasSummary": false,
+     "total": 41798,
+     "members": 10
+    },
     {
      "eventNo": "44469917",
      "title": "IVE",
@@ -772,17 +785,6 @@
      "hasSummary": true,
      "total": 750,
      "members": 11
-    },
-    {
-     "eventNo": "44750768",
-     "title": "SUPER JUNIOR D&E",
-     "description": "Sign Event & Special Photo Event",
-     "start": "2026-12-29 13:00:00.0",
-     "end": "2027-01-01 00:00:00.0",
-     "autofound": true,
-     "status": "upcoming",
-     "tracked": false,
-     "hasSummary": false
     }
    ]
   },
