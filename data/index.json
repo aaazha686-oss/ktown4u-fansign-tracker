@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T00:51:45+00:00",
+ "updatedAt": "2026-12-31T00:53:01+00:00",
  "platforms": [
   {
    "id": "ktown4u",
@@ -11,7 +11,7 @@
      "title": "SUPER JUNIOR D&E",
      "description": "Sign Event & Special Photo Event",
      "start": "2026-12-29 13:00:00.0",
-     "end": "2027-01-01 00:00:00.0",
+     "end": "2026-12-31 23:59:00.0",
      "autofound": true,
      "status": "live",
      "tracked": true,
